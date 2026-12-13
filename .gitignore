@@ -1,0 +1,4 @@
+logs/*.csv
+results/*.png
+__pycache__/
+*.pyc
