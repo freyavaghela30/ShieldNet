@@ -1,4 +1,4 @@
-# DDoS Detection & Mitigation Simulator (pure Python, no Mininet/VM required)
+# DDoS Detection & Mitigation Simulator 
 
 Simulates volumetric and low-rate ("shrew") DDoS attacks against a victim
 server, detects them with an entropy + statistical detector operating over
