@@ -9,6 +9,13 @@ an SDN controller (what you'd use with real Mininet) would respond.
 No Mininet, no VM, no admin/root privileges, no Npcap. Everything runs as
 plain Python processes talking over real UDP sockets on localhost.
 
+## Acknowledgment
+
+This project was developed with the assistance of an AI assistant (Claude,
+by Anthropic), which was used to help design the refine code. All design decisions,
+testing, and final implementation choices were  directed by
+the author.
+
 ## Why not Mininet?
 Mininet needs Linux network namespaces, so on Windows it normally requires
 a VM or WSL. This project instead simulates the network at the packet/flow
